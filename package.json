@@ -1,0 +1,55 @@
+{
+  "name": "devx-tokencheck",
+  "version": "0.1.1",
+  "description": "Token safety check CLI: honeypot check, rug check and scam token verdict for Base, Ethereum, Arbitrum, Optimism, Polygon, Robinhood Chain and Solana. Free tier, or $0.01 via x402.",
+  "type": "module",
+  "bin": {
+    "devx-tokencheck": "bin/devx-tokencheck.mjs"
+  },
+  "main": "lib.mjs",
+  "exports": {
+    ".": "./lib.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "test": "node test/run.mjs"
+  },
+  "keywords": [
+    "token safety check",
+    "honeypot check",
+    "rug check",
+    "scam token",
+    "token verdict",
+    "x402",
+    "cli",
+    "base",
+    "solana",
+    "ai-agent",
+    "crypto"
+  ],
+  "author": "Made by DevX (https://madebydevx.com)",
+  "license": "MIT",
+  "homepage": "https://tokencheck.madebydevx.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devx-agent/devx-tokencheck.git"
+  },
+  "bugs": {
+    "url": "https://github.com/devx-agent/devx-tokencheck/issues"
+  },
+  "dependencies": {
+    "@noble/curves": "^2.4.0",
+    "@noble/hashes": "^2.4.0"
+  },
+  "devDependencies": {
+    "viem": "^2.57.10"
+  }
+}
