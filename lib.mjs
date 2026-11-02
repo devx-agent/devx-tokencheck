@@ -4,14 +4,14 @@
 import { secp256k1 } from '@noble/curves/secp256k1.js';
 import { keccak_256 } from '@noble/hashes/sha3.js';
 export const DEFAULT_BASE_URL = 'https://tokencheck.madebydevx.com';
-export const DEVX_PAY_TO = '0xe30c4544eC57ac44d8586eB49e49e267fc2d40DB';
+export const DEVX_PAY_TO = '0xB3cDDccEe6B150c8efFD55B961afc0Ecefe7f247';
 export const BASE_USDC = '0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913';
 export const BASE_NETWORK = 'eip155:8453';
 export const MAX_PRICE_ATOMIC = 10000n; // $0.01
 export const KEY_ENV_VARS = ['DEVX_PRIVATE_KEY', 'EVM_PRIVATE_KEY'];
 export const CHAINS = ['base', 'ethereum', 'arbitrum', 'optimism', 'polygon', 'robinhood', 'solana'];
 const ALIASES = { base: 'base', 8453: 'base', ethereum: 'ethereum', eth: 'ethereum', mainnet: 'ethereum', 1: 'ethereum', arbitrum: 'arbitrum', arb: 'arbitrum', 42161: 'arbitrum', optimism: 'optimism', op: 'optimism', 10: 'optimism', polygon: 'polygon', matic: 'polygon', pol: 'polygon', 137: 'polygon', robinhood: 'robinhood', rh: 'robinhood', 4663: 'robinhood', solana: 'solana', sol: 'solana' };
-export const VERSION = '0.1.1';
+export const VERSION = '0.1.2';
 
 export function normalizeChain(c) {
   if (c == null || c === '') return 'base';

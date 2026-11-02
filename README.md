@@ -53,7 +53,7 @@ Informational only, not financial advice.
 ## Key safety
 
 - The key is read from the environment only, used in-process to sign **one** EIP-3009 USDC `transferWithAuthorization`, and is never written to disk, logged or sent anywhere. Only the signature goes to the API.
-- The CLI signs only when the 402 asks for the `exact` scheme on Base (`eip155:8453`), the asset is Base USDC, the payee is the DevX address `0xe30c4544eC57ac44d8586eB49e49e267fc2d40DB`, and the amount is at most $0.01. Anything else is refused without signing.
+- The CLI signs only when the 402 asks for the `exact` scheme on Base (`eip155:8453`), the asset is Base USDC, the payee is the DevX address `0xB3cDDccEe6B150c8efFD55B961afc0Ecefe7f247`, and the amount is at most $0.01. Anything else is refused without signing.
 - The authorization expires within the quote's timeout (5 minutes).
 - Use a dedicated low-balance wallet for agents.
 

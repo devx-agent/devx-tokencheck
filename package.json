@@ -1,6 +1,6 @@
 {
   "name": "devx-tokencheck",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Token safety check CLI: honeypot check, rug check and scam token verdict for Base, Ethereum, Arbitrum, Optimism, Polygon, Robinhood Chain and Solana. Free tier, or $0.01 via x402.",
   "type": "module",
   "bin": {
